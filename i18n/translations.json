@@ -1,0 +1,536 @@
+{
+  "zh-TW": {
+    "nav": { "about": "關於我", "skills": "專業技能", "experience": "工作經歷", "education": "學歷", "contact": "聯繫方式" },
+    "hero": {
+      "greeting": "你好，我是",
+      "name": "侯君里",
+      "nickname": "Andy",
+      "title": "資深應用工程師 — 專精於數位轉型、AI 自動化與 ESG 永續合規的交匯領域，以跨職能領導力驅動組織卓越營運。",
+      "location": "泰國 北欖府",
+      "email": "andy810323@gmail.com",
+      "cta_linkedin": "LinkedIn 個人檔案",
+      "cta_email": "寄送郵件"
+    },
+    "about": {
+      "label": "關於我",
+      "title": "以技術創新驅動商業價值",
+      "p1": "我是一位前瞻性的 IT 專案經理與系統工程師，專注於數位轉型、環境永續及企業營運的交叉領域。憑藉連結技術創新與策略性商業目標的深厚背景，我擅長將複雜的工作流程轉化為可擴展的自動化解決方案。",
+      "p2": "在財務與營運領域，我執行並優化 ERP 財務結帳流程，確保高度準確的工作流程。在永續發展方面，我推動綠色合規，實施 ISO 14064 與 ISO 14067 體系，取得官方驗證，並共同撰寫企業 ESG 報告。",
+      "p3": "受效率驅動，我善用 AI 工具建構數據導向的 Power BI 儀表板與 RPA 自動化流程，解鎖可操作的商業洞察。",
+      "highlight_years": "10+",
+      "highlight_years_label": "年專業經驗",
+      "highlight_lang": "3",
+      "highlight_lang_label": "語言能力"
+    },
+    "skills": {
+      "label": "專業技能",
+      "title": "核心能力與技術堆疊",
+      "subtitle": "橫跨數位轉型、數據分析與永續合規的多維技能組合",
+      "cat1_title": "數位轉型與自動化",
+      "cat1_tags": ["ERP 系統優化", "Microsoft Power Automate", "RPA 流程自動化", "AI 工具應用", "系統導入與上線"],
+      "cat2_title": "數據分析與商業智慧",
+      "cat2_tags": ["Power BI 儀表板", "Excel 進階公式", "MySQL / phpMyAdmin", "Google Analytics", "CRM 數據分析"],
+      "cat3_title": "永續發展與 ESG",
+      "cat3_tags": ["ISO 14064 溫室氣體盤查", "ISO 14067 碳足跡", "ESG 報告撰寫", "綠色合規管理", "永續發展策略"]
+    },
+    "experience": {
+      "label": "工作經歷",
+      "title": "職業發展歷程",
+      "subtitle": "從生物科學研究到數位轉型，持續以跨領域思維創造價值",
+      "jobs": [
+        {
+          "period": "2023 年 8 月 – 至今",
+          "role": "資深應用工程師",
+          "company": "JINPAO Precision Industry Co., Ltd.",
+          "location": "泰國 北欖府",
+          "achievements": [
+            "規劃並管理內部系統導入，同時交付專業的駐點 IT 服務",
+            "運用 AI 工具開發數據導向的 Power BI 儀表板與 RPA 自動化流程",
+            "執行並優化 ERP 財務結帳，確保高精準度的會計工作流程",
+            "實施 ISO 14064/14067 體系，取得驗證並共同撰寫 ESG 報告"
+          ]
+        },
+        {
+          "period": "2023 年 1 月 – 2023 年 8 月",
+          "role": "副專案經理",
+          "company": "Flash Express",
+          "location": "泰國 曼谷",
+          "achievements": [
+            "起草商業合約、協商續約，並協調文件審核與審批流程",
+            "支援財務工作，包括逾期追蹤、折扣申請與帳務核對",
+            "執行銷售任務，支援銷售營運並管理客戶關係",
+            "處理客戶服務，包括索賠、運送問題與客戶關係管理"
+          ]
+        },
+        {
+          "period": "2022 年 6 月 – 2022 年 12 月",
+          "role": "商務合約經理",
+          "company": "Flash Express",
+          "location": "泰國 曼谷",
+          "achievements": [
+            "協同管理層審查並實施合約程序與合規政策",
+            "維護內部合約規範並對員工進行合約管理培訓",
+            "透過定期銷售報告及每週競爭分析，監控關鍵績效指標 (KPI)",
+            "建構 CRM 洞察以驅動產品上市、促銷活動與銷售計畫"
+          ]
+        },
+        {
+          "period": "2021 年 12 月 – 2022 年 12 月",
+          "role": "副總裁執行助理",
+          "company": "Flash Express",
+          "location": "泰國 曼谷",
+          "achievements": [
+            "協助副總裁辦公室運作，安排會議、出席會議並記錄會議紀要",
+            "處理端到端的員工入職與離職流程，並培訓新進人員",
+            "追蹤專案時程，引導團隊按時達成關鍵里程碑",
+            "利用預建數據模型，支援即席報告及數據提取請求"
+          ]
+        },
+        {
+          "period": "2020 年 12 月 – 2021 年 5 月",
+          "role": "專案商業分析師",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "美國 達拉斯",
+          "achievements": [
+            "主導 Magento 電商平台的開發與管理，確保線上營運穩定",
+            "對 Amazon 上線模式進行系統性研究，以篩選高利潤產品",
+            "開發 CRM 策略，利用聚類技術與 RFM 模型進行規劃",
+            "對產品、行業及市場潛力進行深入研究，以支援策略性決策"
+          ]
+        },
+        {
+          "period": "2020 年 12 月 – 2021 年 5 月",
+          "role": "電商行銷分析師",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "美國 達拉斯",
+          "achievements": [
+            "經營 eBay 商店，包含商品上架、行銷活動、規劃、銷售及客戶支援",
+            "運用 Google Analytics 衡量行銷績效並強化 SEO/SEM 策略",
+            "透過 MailChimp 規劃並推廣電子郵件行銷活動，以驅動業績增長",
+            "在 Facebook 和 Instagram 上開發並管理社群媒體廣告活動"
+          ]
+        },
+        {
+          "period": "2020 年 8 月 – 2020 年 12 月",
+          "role": "商業專案分析實習生",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "美國 達拉斯",
+          "achievements": [
+            "運用 HTML/CSS 維護並更新網站，確保穩定的效能表現",
+            "透過 phpMyAdmin 查詢 MySQL 資料庫，並在 Excel 中處理數據以產出每週報告",
+            "及時產生具備可操作洞察的報告，以支援跨部門的決策制定",
+            "透過執行成效分析與撰寫廣告內容，管理 Google Ads 廣告活動"
+          ]
+        },
+        {
+          "period": "2016 年 12 月 – 2017 年 12 月",
+          "role": "網頁維護分析師 (替代役)",
+          "company": "行政院農業委員會林務局",
+          "location": "台灣 台北",
+          "achievements": [
+            "進行資料驗證並透過跨團隊溝通解決 50 多個網站錯誤",
+            "監管 40 個官方網站的日常維護與定期更新",
+            "經營 40 個 Facebook 粉絲專頁的社群媒體，提升互動度與內容一致性",
+            "利用 Google Analytics 分析營運狀況，並向各部門提供績效報告"
+          ]
+        },
+        {
+          "period": "2014 年 9 月 – 2016 年 6 月",
+          "role": "研究助理 / 分析師",
+          "company": "國立臺灣大學",
+          "location": "台灣 台北",
+          "achievements": [
+            "透過撰寫計畫書、協調機構合作及監督風險緩釋來主導研究專案",
+            "執行跨學科實驗，包含細胞實驗、動物模型、基因組學及蛋白質組學",
+            "在 Excel 中建立資料視覺化以總結研究發現，並透過簡報進行成果發表",
+            "評估研究模型，提供研究策略建議，並引導選擇有效的實驗方法"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "label": "學歷",
+      "title": "學術背景",
+      "degrees": [
+        { "period": "2019 – 2021", "degree": "商業分析碩士", "school": "德州大學達拉斯分校 Naveen Jindal 管理學院" },
+        { "period": "2014 – 2016", "degree": "分子與細胞生物學碩士", "school": "國立臺灣大學" },
+        { "period": "2010 – 2014", "degree": "生命科學學士", "school": "國立中興大學" }
+      ]
+    },
+    "languages_section": {
+      "label": "語言能力",
+      "title": "多語溝通能力",
+      "langs": [
+        { "flag": "🇹🇼", "name": "繁體中文", "level": "母語", "percent": 100 },
+        { "flag": "🇺🇸", "name": "英文", "level": "專業流利", "percent": 90 },
+        { "flag": "🇹🇭", "name": "泰文", "level": "專業流利", "percent": 90 }
+      ]
+    },
+    "contact": {
+      "label": "聯繫方式",
+      "title": "讓我們開始對話",
+      "subtitle": "無論是數位轉型、自動化或 ESG 策略，歡迎隨時與我聯繫！",
+      "email_label": "電子郵件",
+      "linkedin_label": "LinkedIn",
+      "location_label": "所在地",
+      "location_value": "泰國 北欖府"
+    },
+    "footer": { "text": "© 2026 Chun-Li (Andy) Hou. 保留所有權利。" }
+  },
+  "en": {
+    "nav": { "about": "About", "skills": "Skills", "experience": "Experience", "education": "Education", "contact": "Contact" },
+    "hero": {
+      "greeting": "Hello, I'm",
+      "name": "Chun-Li Hou",
+      "nickname": "Andy",
+      "title": "Senior Application Engineer — Specializing at the intersection of digital transformation, AI automation, and ESG compliance, driving operational excellence through cross-functional leadership.",
+      "location": "Samut Prakan, Thailand",
+      "email": "andy810323@gmail.com",
+      "cta_linkedin": "LinkedIn Profile",
+      "cta_email": "Send Email"
+    },
+    "about": {
+      "label": "About Me",
+      "title": "Driving Business Value Through Technical Innovation",
+      "p1": "I am a forward-thinking IT Project Manager and Systems Engineer specializing at the intersection of digital transformation, environmental sustainability, and corporate operations. With a strong background in bridging technical innovation and strategic business goals, I excel at transforming complex workflows into scalable, automated solutions.",
+      "p2": "In finance and operations, I execute and optimize ERP financial closing to ensure highly accurate workflows. In the sustainability space, I drive green compliance by implementing ISO 14064 and ISO 14067 systems, achieving official verification, and co-authoring corporate ESG reports.",
+      "p3": "Driven by efficiency, I leverage modern AI tools to build data-driven Power BI dashboards and automated RPA processes that unlock actionable business insights.",
+      "highlight_years": "10+",
+      "highlight_years_label": "Years of Experience",
+      "highlight_lang": "3",
+      "highlight_lang_label": "Languages"
+    },
+    "skills": {
+      "label": "Skills",
+      "title": "Core Competencies & Tech Stack",
+      "subtitle": "A multidimensional skill set spanning digital transformation, data analytics, and sustainability compliance",
+      "cat1_title": "Digital Transformation & Automation",
+      "cat1_tags": ["ERP System Optimization", "Microsoft Power Automate", "RPA Process Automation", "AI Tool Application", "System Rollout & Go-Live"],
+      "cat2_title": "Data Analytics & Business Intelligence",
+      "cat2_tags": ["Power BI Dashboards", "Advanced Excel Formulas", "MySQL / phpMyAdmin", "Google Analytics", "CRM Data Analysis"],
+      "cat3_title": "Sustainability & ESG",
+      "cat3_tags": ["ISO 14064 GHG Inventory", "ISO 14067 Carbon Footprint", "ESG Report Writing", "Green Compliance Management", "Sustainability Strategy"]
+    },
+    "experience": {
+      "label": "Experience",
+      "title": "Career Journey",
+      "subtitle": "From biological science research to digital transformation, continuously creating value through cross-disciplinary thinking",
+      "jobs": [
+        {
+          "period": "Aug 2023 – Present",
+          "role": "Senior Application Engineer",
+          "company": "JINPAO Precision Industry Co., Ltd.",
+          "location": "Samut Prakan, Thailand",
+          "achievements": [
+            "Executed and optimized ERP financial closing to ensure highly accurate accounting workflows",
+            "Implemented ISO 14064/14067 systems, achieved verification, and co-authored ESG reports",
+            "Leveraged AI tools to develop data-driven Power BI dashboards and automated RPA processes",
+            "Planned and managed internal system rollouts alongside delivering on-site external IT services"
+          ]
+        },
+        {
+          "period": "Jan 2023 – Aug 2023",
+          "role": "Deputy Project Manager",
+          "company": "Flash Express",
+          "location": "Bangkok, Thailand",
+          "achievements": [
+            "Prepared commercial contracts, negotiated renewals, and coordinated document approvals",
+            "Supported finance works, including overdue follow-ups, rebate applications, and billing reconciliation",
+            "Conducted sales missions, supported sales operations, and managed customer relationships",
+            "Handled customer services, including claims, shipment issues, and relationship management"
+          ]
+        },
+        {
+          "period": "Jun 2022 – Dec 2022",
+          "role": "Commercial Contract Manager",
+          "company": "Flash Express",
+          "location": "Bangkok, Thailand",
+          "achievements": [
+            "Collaborated with management to review and implement contract procedures and compliance policies",
+            "Maintained internal contract guidelines and conducted staff training on contract management",
+            "Monitored KPIs through regular sales reporting and weekly competitive analysis",
+            "Built CRM insights to drive product launches, promotional campaigns, and sales initiatives"
+          ]
+        },
+        {
+          "period": "Dec 2021 – Dec 2022",
+          "role": "Executive Assistant to Vice President",
+          "company": "Flash Express",
+          "location": "Bangkok, Thailand",
+          "achievements": [
+            "Supported VP office operations by arranging meetings, attending sessions, and recording minutes",
+            "Handled end-to-end staff onboarding and resignation processes, and trained newly hired employees",
+            "Tracked project schedules and guided teams to meet key milestones on time",
+            "Supported ad-hoc reports and data extraction requests by leveraging pre-built data models"
+          ]
+        },
+        {
+          "period": "Dec 2020 – May 2021",
+          "role": "Project Business Analyst",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "Dallas, USA",
+          "achievements": [
+            "Led development and management of Magento e-commerce platform, ensuring online operations",
+            "Conducted systematic research on Amazon launch models to select high-profit products",
+            "Developed CRM strategies leveraging clustering techniques and RFM model programming",
+            "Performed studies on products, industries, and market potentials to support strategic decisions"
+          ]
+        },
+        {
+          "period": "Dec 2020 – May 2021",
+          "role": "E-commerce Marketing Analyst",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "Dallas, USA",
+          "achievements": [
+            "Operated eBay stores, including listings, marketing campaigns, planning, sales, and customer support",
+            "Leveraged Google Analytics to measure marketing performance and enhanced SEO/SEM strategies",
+            "Structured and promoted email marketing campaigns via MailChimp to drive sales growth",
+            "Developed and managed social media advertising campaigns on Facebook and Instagram"
+          ]
+        },
+        {
+          "period": "Aug 2020 – Dec 2020",
+          "role": "Business Project Analysis Intern",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "Dallas, USA",
+          "achievements": [
+            "Maintained and updated websites leveraging HTML/CSS to ensure consistent performance",
+            "Produced weekly reports by querying MySQL through phpMyAdmin and processing results in Excel",
+            "Generated timely reports delivering actionable insights to support decision-making across departments",
+            "Managed Google Ads campaigns by conducting performance analysis and creating ad content"
+          ]
+        },
+        {
+          "period": "Dec 2016 – Dec 2017",
+          "role": "Web Maintenance Analyst (Alternative Military Service)",
+          "company": "Forestry Bureau, Council of Agriculture, Executive Yuan",
+          "location": "Taipei City, Taiwan",
+          "achievements": [
+            "Conducted data validation and resolved 50 website errors via cross-team communication",
+            "Oversaw maintenance and regular updates for a portfolio of 40 websites",
+            "Managed social media for 40 Facebook fan pages, driving engagement and content consistency",
+            "Utilized Google Analytics to analyze operations and provide performance reports to departments"
+          ]
+        },
+        {
+          "period": "Sep 2014 – Jun 2016",
+          "role": "Research Analyst",
+          "company": "National Taiwan University",
+          "location": "Taipei City, Taiwan",
+          "achievements": [
+            "Directed projects by preparing proposals, coordinating with institutions, and overseeing risk mitigation",
+            "Performed cross-disciplinary experiments, including cellular, animal models, genomics, and proteomics",
+            "Created data visualizations in Excel to summarize findings and delivered presentations through PPT",
+            "Assessed models, advised on research strategies, and guided selection of effective approaches"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "label": "Education",
+      "title": "Academic Background",
+      "degrees": [
+        { "period": "2019 – 2021", "degree": "Master of Science, Business Analytics", "school": "Naveen Jindal School of Management, UT Dallas" },
+        { "period": "2014 – 2016", "degree": "Master of Science, Molecular and Cellular Biology", "school": "National Taiwan University" },
+        { "period": "2010 – 2014", "degree": "Bachelor of Science, Life Sciences", "school": "National Chung Hsing University" }
+      ]
+    },
+    "languages_section": {
+      "label": "Languages",
+      "title": "Multilingual Communication",
+      "langs": [
+        { "flag": "🇹🇼", "name": "Traditional Chinese", "level": "Native", "percent": 100 },
+        { "flag": "🇺🇸", "name": "English", "level": "Full Professional", "percent": 90 },
+        { "flag": "🇹🇭", "name": "Thai", "level": "Full Professional", "percent": 90 }
+      ]
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "Let's Start a Conversation",
+      "subtitle": "Whether it's digital transformation, automation, or ESG strategy, feel free to reach out!",
+      "email_label": "Email",
+      "linkedin_label": "LinkedIn",
+      "location_label": "Location",
+      "location_value": "Samut Prakan, Thailand"
+    },
+    "footer": { "text": "© 2026 Chun-Li (Andy) Hou. All rights reserved." }
+  },
+  "th": {
+    "nav": { "about": "เกี่ยวกับผม", "skills": "ทักษะและความสามารถ", "experience": "ประสบการณ์การทำงาน", "education": "ประวัติการศึกษา", "contact": "ช่องทางการติดต่อ" },
+    "hero": {
+      "greeting": "สวัสดีครับ ผม",
+      "name": "ชุนหลี่ โฮว",
+      "nickname": "Andy",
+      "title": "วิศวกรแอปพลิเคชันอาวุโส — ผู้เชี่ยวชาญด้านการบูรณาการเทคโนโลยีเพื่อการเปลี่ยนผ่านสู่ดิจิทัล (Digital Transformation), ระบบอัตโนมัติด้วย AI (AI Automation) และการปฏิบัติตามมาตรฐาน ESG เพื่อมุ่งขับเคลื่อนความเป็นเลิศในการดำเนินงานด้วยภาวะผู้นำข้ามสายงาน (Cross-functional Leadership)",
+      "location": "จังหวัดสมุทรปราการ, ประเทศไทย",
+      "email": "andy810323@gmail.com",
+      "cta_linkedin": "LinkedIn Profile",
+      "cta_email": "ส่งอีเมล"
+    },
+    "about": {
+      "label": "เกี่ยวกับผม",
+      "title": "สร้างมูลค่าทางธุรกิจด้วยนวัตกรรมทางเทคโนโลยี",
+      "p1": "ผมเป็นผู้จัดการโครงการไอที (IT Project Manager) และวิศวกรระบบ (Systems Engineer) ที่มีวิสัยทัศน์กว้างไกล มุ่งเน้นการทำงานร่วมกันระหว่างการเปลี่ยนผ่านสู่ดิจิทัล ความยั่งยืนด้านสิ่งแวดล้อม และการดำเนินงานขององค์กร ด้วยประสบการณ์ที่แข็งแกร่งในการเชื่อมโยงนวัตกรรมทางเทคนิคเข้ากับเป้าหมายทางธุรกิจเชิงกลยุทธ์ ผมมีความเชี่ยวชาญในการพัฒนาและปรับปรุงกระบวนการทำงานที่ซับซ้อนให้กลายเป็นโซลูชันระบบอัตโนมัติที่รองรับการขยายตัวในอนาคตได้อย่างมีประสิทธิภาพ",
+      "p2": "สำหรับบทบาทด้านการเงินและการดำเนินงาน ผมมีประสบการณ์ในด้านการจัดการและเพิ่มประสิทธิภาพการปิดบัญชีในระบบ ERP เพื่อให้มั่นใจว่าเวิร์คโฟลว์ทางบัญชีมีความถูกต้องและแม่นยำสูงสุด ในส่วนของความยั่งยืน ผมได้ขับเคลื่อนการดำเนินงานที่เป็นมิตรต่อสิ่งแวดล้อมและการปฏิบัติตามมาตรฐานสากล โดยเป็นผู้นำในการจัดทำระบบมาตรฐาน ISO 14064 (การประเมินคาร์บอนฟุตพริ้นท์ขององค์กร) และ ISO 14067 (การประเมินคาร์บอนฟุตพริ้นท์ของผลิตภัณฑ์) จนได้รับการรับรองอย่างเป็นทางการ ตลอดจนร่วมจัดทำรายงานด้านความยั่งยืน (ESG Report) ขององค์กร",
+      "p3": "ด้วยความมุ่งมั่นในการยกระดับประสิทธิภาพ ผมได้ประยุกต์ใช้เครื่องมือ AI สมัยใหม่ในการพัฒนาแดชบอร์ดด้วย Power BI เพื่อนำข้อมูลมาวิเคราะห์และขับเคลื่อนการตัดสินใจ ตลอดจนจัดทำระบบกระบวนการทำงานอัตโนมัติ (RPA) เพื่อปลดล็อกข้อมูลเชิงลึกทางธุรกิจที่สามารถนำไปปรับใช้และสร้างผลลัพธ์ได้อย่างเป็นรูปธรรม",
+      "highlight_years": "10+",
+      "highlight_years_label": "ปีประสบการณ์ทำงาน",
+      "highlight_lang": "3",
+      "highlight_lang_label": "ภาษาที่เชี่ยวชาญ"
+    },
+    "skills": {
+      "label": "ทักษะและความสามารถ",
+      "title": "ขีดความสามารถหลักและเทคโนโลยีที่ใช้",
+      "subtitle": "ทักษะแบบพหุมิติที่บูรณาการระหว่างการเปลี่ยนผ่านสู่ดิจิทัล การวิเคราะห์ข้อมูล และการบริหารจัดการความยั่งยืน",
+      "cat1_title": "การเปลี่ยนผ่านสู่ดิจิทัลและระบบอัตโนมัติ (Digital Transformation & Automation)",
+      "cat1_tags": ["การเพิ่มประสิทธิภาพระบบ ERP", "Microsoft Power Automate", "ระบบอัตโนมัติ RPA (RPA Automation)", "การประยุกต์ใช้เครื่องมือ AI", "การบริหารจัดการและนำระบบขึ้นใช้งาน (System Rollout & Go-Live)"],
+      "cat2_title": "การวิเคราะห์ข้อมูลและระบบสารสนเทศเพื่อการตัดสินใจ (Data Analytics & Business Intelligence)",
+      "cat2_tags": ["การสร้างแดชบอร์ดด้วย Power BI", "การประยุกต์ใช้สูตร Excel ขั้นสูง", "MySQL / phpMyAdmin", "Google Analytics", "การวิเคราะห์ข้อมูลลูกค้า (CRM Data Analysis)"],
+      "cat3_title": "ความยั่งยืนและการดำเนินงานตามกรอบ ESG (Sustainability & ESG)",
+      "cat3_tags": ["การจัดทำบัญชีก๊าซเรือนกระจก ISO 14064 (GHG Inventory)", "การประเมินคาร์บอนฟุตพริ้นท์ของผลิตภัณฑ์ ISO 14067", "การจัดทำรายงานความยั่งยืน (ESG Reporting)", "การบริหารจัดการความสอดคล้องที่เป็นมิตรต่อสิ่งแวดล้อม", "การวางกลยุทธ์เพื่อความยั่งยืน (Sustainability Strategy)"]
+    },
+    "experience": {
+      "label": "ประสบการณ์การทำงาน",
+      "title": "ประวัติการทำงานและเส้นทางอาชีพ",
+      "subtitle": "จากพื้นฐานการวิจัยด้านวิทยาศาสตร์ชีวภาพสู่ความเป็นมืออาชีพด้านการเปลี่ยนผ่านสู่ดิจิทัล มุ่งสร้างมูลค่าเพิ่มอย่างต่อเนื่องด้วยความคิดริเริ่มแบบข้ามศาสตร์",
+      "jobs": [
+        {
+          "period": "ส.ค. 2023 – ปัจจุบัน",
+          "role": "วิศวกรแอปพลิเคชันอาวุโส (Senior Application Engineer)",
+          "company": "JINPAO Precision Industry Co., Ltd.",
+          "location": "สมุทรปราการ, ประเทศไทย",
+          "achievements": [
+            "วางแผนและบริหารจัดการการนำระบบงานภายในมาใช้งานจริง (System Rollout) ควบคู่กับการให้บริการสนับสนุนด้านไอที (IT Support) ที่มีประสิทธิภาพ",
+            "ประยุกต์ใช้เครื่องมือ AI ในการออกแบบและพัฒนาแดชบอร์ดด้วย Power BI เพื่อการวิเคราะห์ข้อมูล พร้อมพัฒนาระบบงานอัตโนมัติด้วย RPA",
+            "ดำเนินการและเพิ่มประสิทธิภาพกระบวนการปิดบัญชีในระบบ ERP เพื่อให้มั่นใจในความถูกต้องและรวดเร็วของรายงานทางการเงิน",
+            "ขับเคลื่อนการจัดทำระบบมาตรฐาน ISO 14064 และ ISO 14067 จนได้รับการรับรองระบบงานอย่างเป็นทางการ ตลอดจนร่วมจัดทำรายงานความยั่งยืน (ESG Report)"
+          ]
+        },
+        {
+          "period": "ม.ค. 2023 – ส.ค. 2023",
+          "role": "รองผู้จัดการโครงการ (Deputy Project Manager)",
+          "company": "Flash Express",
+          "location": "กรุงเทพฯ, ประเทศไทย",
+          "achievements": [
+            "จัดเตรียมสัญญาเชิงพาณิชย์ เจรจาต่ออายุสัญญา และประสานงานการอนุมัติเอกสาร",
+            "สนับสนุนงานด้านการเงิน ได้แก่ การติดตามทวงถามหนี้ค้างชำระ การพิจารณาอนุมัติส่วนลด และการกระทบยอดบัญชีลูกค้า",
+            "ดำเนินงานด้านยอดขาย สนับสนุนกิจกรรมการดำเนินงานของฝ่ายขาย และบริหารลูกค้าสัมพันธ์",
+            "บริหารจัดการงานบริการลูกค้า ครอบคลุมการจัดการเรื่องร้องเรียน ปัญหาการจัดส่งสินค้า และการรักษาความสัมพันธ์อันดีกับลูกค้า"
+          ]
+        },
+        {
+          "period": "มิ.ย. 2022 – ธ.ค. 2022",
+          "role": "ผู้จัดการฝ่ายสัญญาเชิงพาณิชย์ (Commercial Contract Manager)",
+          "company": "Flash Express",
+          "location": "กรุงเทพฯ, ประเทศไทย",
+          "achievements": [
+            "ประสานงานร่วมกับฝ่ายบริหารเพื่อตรวจสอบสัญญากับคู่ค้า รวมถึงควบคุมการดำเนินงานตามเงื่อนไขของสัญญาและนโยบายการปฏิบัติตามเกณฑ์ขององค์กร",
+            "จัดทำและควบคุมมาตรฐานข้อกำหนดสัญญาภายในองค์กร ตลอดจนจัดอบรมพัฒนาทักษะแก่พนักงานเกี่ยวกับการบริหารจัดการสัญญา",
+            "ติดตามและประเมินผล KPI ผ่านการจัดทำรายงานการขายและการวิเคราะห์คู่แข่งเป็นประจำทุกสัปดาห์",
+            "วิเคราะห์ข้อมูลจากระบบบริหารความสัมพันธ์ลูกค้า (CRM) เพื่อนำเสนอข้อมูลเชิงลึกที่นำไปใช้ขับเคลื่อนการเปิดตัวผลิตภัณฑ์ การจัดแคมเปญส่งเสริมการขาย และกลยุทธ์การขาย"
+          ]
+        },
+        {
+          "period": "ธ.ค. 2021 – ธ.ค. 2022",
+          "role": "ผู้ช่วยบริหารของรองประธานกรรมการ (Executive Assistant to Vice President)",
+          "company": "Flash Express",
+          "location": "กรุงเทพฯ, ประเทศไทย",
+          "achievements": [
+            "สนับสนุนการดำเนินงานในสำนักงานรองประธานกรรมการ จัดการตารางงาน ประสานงานการประชุม ตลอดจนจัดบันทึกรายงานการประชุมอย่างเป็นทางการ",
+            "บริหารจัดการกระบวนการเริ่มงานและการลาออกของพนักงาน (Onboarding & Offboarding) แบบครบวงจร พร้อมจัดปฐมนิเทศฝึกอบรมพนักงานใหม่",
+            "ติดตามความคืบหน้าของโครงการต่าง ๆ และประสานงานร่วมกับทีมงานเพื่อให้บรรลุผลสำเร็จตามเป้าหมายหลักในกรอบเวลาที่กำหนด",
+            "สนับสนุนการจัดทำรายงานเฉพาะกิจและการดึงข้อมูลตามคำขอ โดยใช้ประโยชน์จากแบบจำลองข้อมูลที่สร้างไว้ล่วงหน้า"
+          ]
+        },
+        {
+          "period": "ธ.ค. 2020 – พ.ค. 2021",
+          "role": "นักวิเคราะห์ธุรกิจประจำโครงการ (Project Business Analyst)",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "ดัลลัส, สหรัฐอเมริกา",
+          "achievements": [
+            "เป็นผู้นำในการพัฒนาและบริหารจัดการแพลตฟอร์มร้านค้าออนไลน์ Magento เพื่อรักษาประสิทธิภาพการดำเนินงานของธุรกิจอีคอมเมิร์ซ",
+            "ทำการวิจัยเชิงระบบเกี่ยวกับรูปแบบการเปิดตัวสินค้าบน Amazon เพื่อคัดเลือกผลิตภัณฑ์ที่ทำกำไรได้สูง",
+            "พัฒนากลยุทธ์การบริหารความสัมพันธ์ลูกค้า (CRM Strategy) โดยใช้เทคนิคการแบ่งกลุ่มลูกค้า (Customer Clustering) และการวิเคราะห์ตามโมเดล RFM",
+            "ศึกษาและวิเคราะห์เกี่ยวกับผลิตภัณฑ์ อุตสาหกรรม และศักยภาพของตลาด เพื่อสนับสนุนการตัดสินใจเชิงกลยุทธ์"
+          ]
+        },
+        {
+          "period": "ธ.ค. 2020 – พ.ค. 2021",
+          "role": "นักวิเคราะห์การตลาดอีคอมเมิร์ซ (E-commerce Marketing Analyst)",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "ดัลลัส, สหรัฐอเมริกา",
+          "achievements": [
+            "บริหารจัดการร้านค้าบน eBay ครอบคลุมการลงรายการสินค้า แคมเปญการตลาด การวางแผน ยอดขาย และการดูแลลูกค้า",
+            "ประยุกต์ใช้ Google Analytics ในการประเมินประสิทธิภาพกิจกรรมทางการตลาด พร้อมเพิ่มประสิทธิภาพกลยุทธ์ SEO/SEM",
+            "จัดทำและส่งเสริมแคมเปญการตลาดผ่านอีเมลด้วย MailChimp เพื่อขับเคลื่อนการเติบโตของยอดขาย",
+            "พัฒนาและบริหารจัดการแคมเปญโฆษณาบนโซเชียลมีเดีย ทั้ง Facebook และ Instagram"
+          ]
+        },
+        {
+          "period": "ส.ค. 2020 – ธ.ค. 2020",
+          "role": "ผู้ช่วยวิเคราะห์ธุรกิจโครงการ (Business Project Analysis Intern)",
+          "company": "Foxconn (S&B Industry Inc.)",
+          "location": "ดัลลัส, สหรัฐอเมริกา",
+          "achievements": [
+            "ดูแลรักษาและอัปเดตเว็บไซต์โดยใช้ HTML/CSS เพื่อให้มั่นใจในประสิทธิภาพการทำงานที่สม่ำเสมอ",
+            "จัดทำรายงานประจำสัปดาห์โดยการสืบค้นฐานข้อมูล MySQL ผ่าน phpMyAdmin และประมวลผลข้อมูลใน Excel",
+            "จัดทำรายงานเชิงลึกที่นำไปปฏิบัติได้จริงอย่างทันท่วงที เพื่อสนับสนุนการตัดสินใจร่วมกันระหว่างแผนกต่าง ๆ",
+            "บริหารจัดการแคมเปญ Google Ads โดยการวิเคราะห์ประสิทธิภาพและสร้างสรรค์เนื้อหาโฆษณา"
+          ]
+        },
+        {
+          "period": "ธ.ค. 2016 – ธ.ค. 2017",
+          "role": "นักวิเคราะห์งานบำรุงรักษาเว็บไซต์ (Web Maintenance Analyst)",
+          "company": "กรมป่าไม้ คณะกรรมการการเกษตร สภาบริหาร",
+          "location": "ไทเป, ไต้หวัน",
+          "achievements": [
+            "ดำเนินการตรวจสอบความถูกต้องของข้อมูล และแก้ไขข้อผิดพลาดของเว็บไซต์ 50 จุดผ่านการประสานงานระหว่างทีม",
+            "ดูแลการบำรุงรักษาและอัปเดตข้อมูลเป็นประจำสำหรับพอร์ตโฟลิโอเว็บไซต์ 40 เว็บไซต์",
+            "บริหารจัดการโซเชียลมีเดียสำหรับแฟนเพจ Facebook 40 เพจ เพื่อขับเคลื่อนการมีส่วนร่วมและความสอดคล้องของเนื้อหา",
+            "ใช้ Google Analytics ในการวิเคราะห์การดำเนินงานและจัดทำรายงานประสิทธิภาพเสนอต่อแผนกต่าง ๆ"
+          ]
+        },
+        {
+          "period": "ก.ย. 2014 – มิ.ย. 2016",
+          "role": "นักวิเคราะห์งานวิจัย (Research Analyst)",
+          "company": "มหาวิทยาลัยแห่งชาติไต้หวัน (National Taiwan University)",
+          "location": "ไทเป, ไต้หวัน",
+          "achievements": [
+            "ดำเนินโครงการวิจัยโดยการจัดทำข้อเสนอโครงการ ประสานงานร่วมกับสถาบันต่าง ๆ และดูแลการลดความเสี่ยง",
+            "ทำการทดลองข้ามศาสตร์ ครอบคลุมการวิจัยระดับเซลล์ แบบจำลองสัตว์ จีโนมิกส์ และโปรตีโอมิกส์",
+            "จัดทำข้อมูลวิเคราะห์ใน Excel และนำเสนอสรุปผลการวิจัยผ่าน PowerPoint",
+            "ประเมินแบบจำลอง ให้คำปรึกษาเกี่ยวกับกลยุทธ์การวิจัย และแนะนำการเลือกแนวทางที่มีประสิทธิภาพ"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "label": "การศึกษา",
+      "title": "ประวัติการศึกษา",
+      "degrees": [
+        { "period": "2019 – 2021", "degree": "ปริญญาโทวิทยาศาสตรมหาบัณฑิต สาขาวิชาการวิเคราะห์ข้อมูลทางธุรกิจ (M.S. in Business Analytics)", "school": "คณะการจัดการนาวีน จินดาล มหาวิทยาลัยเทกซัสแห่งดัลลัส (Naveen Jindal School of Management, UT Dallas)" },
+        { "period": "2014 – 2016", "degree": "ปริญญาโทวิทยาศาสตรมหาบัณฑิต สาขาวิชาชีววิทยาระดับโมเลกุลและเซลล์ (M.S. in Molecular and Cellular Biology)", "school": "มหาวิทยาลัยแห่งชาติไต้หวัน (National Taiwan University)" },
+        { "period": "2010 – 2014", "degree": "ปริญญาตรีวิทยาศาสตรบัณฑิต สาขาวิชาวิทยาศาสตร์ชีวภาพ (B.S. in Life Sciences)", "school": "มหาวิทยาลัยแห่งชาติจงซิง (National Chung Hsing University)" }
+      ]
+    },
+    "languages_section": {
+      "label": "ภาษา",
+      "title": "ความสามารถในการสื่อสารหลายภาษา",
+      "langs": [
+        { "flag": "🇹🇼", "name": "ภาษาจีนตัวเต็ม", "level": "ภาษาแม่ (Native)", "percent": 100 },
+        { "flag": "🇺🇸", "name": "ภาษาอังกฤษ", "level": "เชี่ยวชาญระดับมืออาชีพ (Full Professional)", "percent": 90 },
+        { "flag": "🇹🇭", "name": "ภาษาไทย", "level": "เชี่ยวชาญระดับมืออาชีพ (Full Professional)", "percent": 90 }
+      ]
+    },
+    "contact": {
+      "label": "ติดต่อ",
+      "title": "มาเริ่มต้นบทสนทนากัน",
+      "subtitle": "หากคุณสนใจข้อมูลเพิ่มเติมหรือมีข้อเสนอแนะเกี่ยวกับการเปลี่ยนผ่านสู่ดิจิทัล ระบบอัตโนมัติ หรือกลยุทธ์การดำเนินงานด้าน ESG สามารถติดต่อพูดคุยกับผมได้ทันที",
+      "email_label": "อีเมล",
+      "linkedin_label": "LinkedIn",
+      "location_label": "สถานที่",
+      "location_value": "จังหวัดสมุทรปราการ, ประเทศไทย"
+    },
+    "footer": { "text": "© 2026 Chun-Li (Andy) Hou. สงวนลิขสิทธิ์ทั้งหมด" }
+  }
+}

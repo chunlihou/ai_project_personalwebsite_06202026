@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chun-Li (Andy) Hou — Senior Application Engineer</title>
+  <meta name="description" content="Chun-Li (Andy) Hou 個人品牌網頁 — 資深應用工程師，專精數位轉型、AI 自動化與 ESG 永續合規。">
+  <meta name="author" content="Chun-Li (Andy) Hou">
+  <meta property="og:title" content="Chun-Li (Andy) Hou — Senior Application Engineer">
+  <meta property="og:description" content="專精數位轉型、AI 自動化與 ESG 永續合規的資深應用工程師">
+  <meta property="og:image" content="assets/hero.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chun-Li (Andy) Hou — Senior Application Engineer">
+  <meta name="twitter:description" content="專精數位轉型、AI 自動化與 ESG 永續合規的資深應用工程師">
+  <meta name="twitter:image" content="assets/hero.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 導覽列 -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">Andy Hou</a>
+    <ul class="nav-menu" id="menu">
+      <li><a href="#about" id="n-about" data-i18n>關於我</a></li>
+      <li><a href="#skills" id="n-skills" data-i18n>專業技能</a></li>
+      <li><a href="#experience" id="n-exp" data-i18n>工作經歷</a></li>
+      <li><a href="#education" id="n-edu" data-i18n>學歷</a></li>
+      <li><a href="#contact" id="n-contact" data-i18n>聯繫方式</a></li>
+      <li class="lang-sw">
+        <button class="lang-btn" id="lang-btn" aria-label="切換語言">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M2 12h20" />
+            <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+          </svg>
+          <span class="lang-btn-lbl">🇹🇼 繁體中文</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" style="width:12px;height:12px">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div class="lang-drop" id="lang-drop">
+          <button class="lang-opt active" data-lang="zh-TW"><span>🇹🇼</span> 繁體中文</button>
+          <button class="lang-opt" data-lang="en"><span>🇺🇸</span> English</button>
+          <button class="lang-opt" data-lang="th"><span>🇹🇭</span> ไทย</button>
+        </div>
+      </li>
+    </ul>
+    <button class="nav-ham" id="ham" aria-label="選單"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- 翻譯載入 -->
+  <div class="tl-overlay" id="tl-ov">
+    <div class="tl-spinner">
+      <div class="ring"></div>
+      <p id="tl-ov-t">切換中…</p>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-wrap">
+      <div class="hero-txt">
+        <p class="hero-hi" id="h-hi" data-i18n>你好，我是</p>
+        <h1 class="hero-name">
+          <span id="h-name" data-i18n>侯君里</span> <span class="it" id="h-nick" data-i18n>(Andy)</span>
+        </h1>
+        <p class="hero-desc" id="h-desc" data-i18n>資深應用工程師 — 專精於數位轉型、AI 自動化與 ESG 永續合規的交匯領域，以跨職能領導力驅動組織卓越營運。</p>
+        <div class="hero-meta">
+          <span class="hero-meta-i">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span id="h-loc-t" data-i18n>泰國 北欖府</span>
+          </span>
+          <span class="hero-meta-i">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7" />
+            </svg>
+            <span id="h-em-t" data-i18n>andy810323@gmail.com</span>
+          </span>
+        </div>
+        <div class="hero-cta">
+          <a href="https://www.linkedin.com/in/chunlihou/" target="_blank" rel="noopener" class="btn btn-p"
+            id="h-cta-li">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+              <rect width="4" height="12" x="2" y="9" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            <span data-i18n>LinkedIn 個人檔案</span>
+          </a>
+          <a href="mailto:andy810323@gmail.com" class="btn btn-s" id="h-cta-em">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7" />
+            </svg>
+            <span data-i18n>寄送郵件</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <div class="hero-photo-wrap">
+          <img src="assets/hero.jpg" alt="Chun-Li (Andy) Hou 個人照片" class="hero-photo" width="300" height="300">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="sec about" id="about">
+    <div class="sec-inner">
+      <div class="sec-head rv">
+        <span class="sec-label" id="a-lbl" data-i18n>關於我</span>
+        <h2 class="sec-title" id="a-ttl" data-i18n>以技術創新驅動商業價值</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-txt rv">
+          <p id="a-p1" data-i18n>我是一位前瞻性的 IT
+            專案經理與系統工程師，專注於數位轉型、環境永續及企業營運的交叉領域。憑藉連結技術創新與策略性商業目標的深厚背景，我擅長將複雜的工作流程轉化為可擴展的自動化解決方案。</p>
+          <p id="a-p2" data-i18n>在財務與營運領域，我執行並優化 ERP 財務結帳流程，確保高度準確的工作流程。在永續發展方面，我推動綠色合規，實施 ISO 14064 與 ISO 14067
+            體系，取得官方驗證，並共同撰寫企業 ESG 報告。</p>
+          <p id="a-p3" data-i18n>受效率驅動，我善用 AI 工具建構數據導向的 Power BI 儀表板與 RPA 自動化流程，解鎖可操作的商業洞察。</p>
+        </div>
+        <div class="about-hl">
+          <div class="hl-card rv rv-d1">
+            <div class="hl-num" id="hl-y" data-i18n>10+</div>
+            <div class="hl-lbl" id="hl-yl" data-i18n>年專業經驗</div>
+          </div>
+          <div class="hl-card rv rv-d2">
+            <div class="hl-num" id="hl-l" data-i18n>3</div>
+            <div class="hl-lbl" id="hl-ll" data-i18n>語言能力</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="sec skills" id="skills">
+    <div class="sec-inner">
+      <div class="sec-head rv">
+        <span class="sec-label" id="sk-lbl" data-i18n>專業技能</span>
+        <h2 class="sec-title" id="sk-ttl" data-i18n>核心能力與技術堆疊</h2>
+        <p class="sec-sub" id="sk-sub" data-i18n>橫跨數位轉型、數據分析與永續合規的多維技能組合</p>
+      </div>
+      <div class="sk-grid">
+        <!-- 數位轉型 -->
+        <div class="sk-card rv rv-d1">
+          <div class="sk-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect width="18" height="18" x="3" y="3" rx="2" />
+              <path d="M7 7h.01" />
+              <path d="M17 7h.01" />
+              <path d="M7 17h.01" />
+              <path d="M17 17h.01" />
+            </svg>
+          </div>
+          <h3 id="sk1-t" data-i18n>數位轉型與自動化</h3>
+          <div class="sk-tags" id="sk1-tags"></div>
+        </div>
+        <!-- 數據分析 -->
+        <div class="sk-card rv rv-d2">
+          <div class="sk-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M3 3v18h18" />
+              <path d="m19 9-5 5-4-4-3 3" />
+            </svg>
+          </div>
+          <h3 id="sk2-t" data-i18n>數據分析與商業智慧</h3>
+          <div class="sk-tags" id="sk2-tags"></div>
+        </div>
+        <!-- ESG -->
+        <div class="sk-card rv rv-d3">
+          <div class="sk-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M17 8c-4 0-8 4-8 8" />
+              <path d="M7 16a4.78 4.78 0 013-1c2.21 0 4 1.79 4 4" />
+              <path d="M12 2c-4 0-8 4-8 8 0 2.21 1.79 4 4 4 1.11 0 2.12-.45 2.85-1.18" />
+              <path d="M20 8c0-2.21-1.79-4-4-4-1.11 0-2.12.45-2.85 1.18" />
+            </svg>
+          </div>
+          <h3 id="sk3-t" data-i18n>永續發展與 ESG</h3>
+          <div class="sk-tags" id="sk3-tags"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="sec exp" id="experience">
+    <div class="sec-inner">
+      <div class="sec-head rv">
+        <span class="sec-label" id="ex-lbl" data-i18n>工作經歷</span>
+        <h2 class="sec-title" id="ex-ttl" data-i18n>職業發展歷程</h2>
+        <p class="sec-sub" id="ex-sub" data-i18n>從生物科學研究到數位轉型，持續以跨領域思維創造價值</p>
+      </div>
+      <div class="tl" id="tl-c">
+        <!-- 由 JavaScript 動態渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="sec edu" id="education">
+    <div class="sec-inner">
+      <div class="sec-head rv">
+        <span class="sec-label" id="ed-lbl" data-i18n>學歷</span>
+        <h2 class="sec-title" id="ed-ttl" data-i18n>學術背景</h2>
+      </div>
+      <div class="edu-grid" id="edu-c">
+        <!-- 由 JavaScript 動態渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages -->
+  <section class="sec langs" id="languages">
+    <div class="sec-inner">
+      <div class="sec-head rv">
+        <span class="sec-label" id="lg-lbl" data-i18n>語言能力</span>
+        <h2 class="sec-title" id="lg-ttl" data-i18n>多語溝通能力</h2>
+      </div>
+      <div class="lg-grid" id="lg-c">
+        <!-- 由 JavaScript 動態渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="sec contact" id="contact">
+    <div class="sec-inner">
+      <div class="contact-inner">
+        <div class="sec-head rv">
+          <span class="sec-label" id="co-lbl" data-i18n>聯繫方式</span>
+          <h2 class="sec-title" id="co-ttl" data-i18n>讓我們開始對話</h2>
+          <p class="sec-sub" id="co-sub" data-i18n>無論是數位轉型、自動化或 ESG 策略，歡迎隨時與我聯繫！</p>
+        </div>
+        <div class="contact-links rv">
+          <a href="mailto:andy810323@gmail.com" class="ct-link">
+            <div class="ct-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7" />
+              </svg>
+            </div>
+            <div class="ct-text">
+              <div class="ct-label" id="co-em-l" data-i18n>電子郵件</div>
+              <div class="ct-val">andy810323@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/chunlihou/" target="_blank" rel="noopener" class="ct-link">
+            <div class="ct-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+                <rect width="4" height="12" x="2" y="9" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+            <div class="ct-text">
+              <div class="ct-label" id="co-li-l" data-i18n>LinkedIn</div>
+              <div class="ct-val">linkedin.com/in/chunlihou</div>
+            </div>
+          </a>
+          <div class="ct-link" style="cursor:default">
+            <div class="ct-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div class="ct-text">
+              <div class="ct-label" id="co-lo-l" data-i18n>所在地</div>
+              <div class="ct-val" id="co-lo-v" data-i18n>泰國 北欖府</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p id="ft-txt" data-i18n>© 2026 Chun-Li (Andy) Hou. 保留所有權利。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
